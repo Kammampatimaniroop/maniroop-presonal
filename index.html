@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maniroop | Personal Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0f1f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%2300e5ff'%3EKM%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">K. <span>Maniroop</span></a>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<!-- Home -->
+<section class="home" id="home">
+    <div class="home-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>K. Maniroop</span></h1>
+        <h2>I'm a <span id="typing">Web Developer</span></h2>
+        <p>
+            I am passionate about web development and technology.
+            I enjoy creating modern, attractive and user-friendly websites.
+        </p>
+
+        <div class="buttons">
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#projects" class="btn outline">My Projects</a>
+        </div>
+
+        <div class="social">
+            <a href="mailto:maniroop.k2016@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <div class="profile">
+        <div class="profile-circle">
+            KM
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <h3>K. Maniroop</h3>
+        <p>
+            Hello! My name is K. Maniroop. I am interested in
+            web development and programming. I love learning new
+            technologies and building creative websites.
+            My goal is to become a skilled web developer.
+        </p>
+        <p><strong>Location:</strong> Hyderabad, India</p>
+        <p><strong>Email:</strong> maniroop.k2016@gmail.com</p>
+        <p><strong>Phone:</strong> 8125281905</p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skill-container">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">PHP</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">Responsive Design</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website to showcase my skills and projects.</p>
+            <span>HTML | CSS | JavaScript</span>
+        </div>
+
+        <div class="project-card">
+            <h3>ManiHub Food</h3>
+            <p>A food ordering website with menus and food categories.</p>
+            <span>HTML | CSS | PHP | MySQL</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Login & Register System</h3>
+            <p>A user registration and login website.</p>
+            <span>HTML | CSS | PHP | MySQL</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- Resume -->
+<section id="resume">
+    <h2 class="heading">My <span>Resume</span></h2>
+    <p>Download my resume to know more about my skills and experience.</p>
+    <a href="resume.pdf" download class="btn">Download Resume</a>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact-info">
+        <p>📧 Email: <a href="mailto:maniroop.k2016@gmail.com">maniroop.k2016@gmail.com</a></p>
+        <p>📞 Phone: <a href="tel:8125281905">8125281905</a></p>
+        <p>📍 Location: Hyderabad, India</p>
+    </div>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 K. Maniroop | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
